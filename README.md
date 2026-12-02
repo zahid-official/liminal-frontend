@@ -1,1 +1,1 @@
-Liminal Interior Design Studio Github Frontend Repository with prd docs
+Liminal Interior Design Studio Github Frontend Repository with prd documents.
