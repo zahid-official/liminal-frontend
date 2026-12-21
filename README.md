@@ -1,1 +1,1 @@
-Liminal Interior Design Studio Github Repositroy.
+Liminal Interior Design Studio Repositroy.
