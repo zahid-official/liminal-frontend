@@ -1,1 +1,1 @@
-Liminal Interior Design Studio Repositroy.
+Liminal Interior Design Studio.
