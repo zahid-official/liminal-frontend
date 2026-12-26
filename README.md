@@ -1,1 +1,1 @@
-Liminal Interior Design Frontend repository.
+Liminal Interior Design Github Frontend repository.
